@@ -1,19 +1,19 @@
-Updated: 2026-11-29T00:28:03.727010+00:00
+Updated: 2026-11-29T08:38:24.815386+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Figure Heloc (FIGR_HELOC)
-  Score: 5.7
-  1h: 0.00% | 24h: 5.69%
-  Price: $1.0620
+  Bitway (BTW)
+  Score: 10.891
+  1h: 5.25% | 24h: -7.90%
+  Price: $1.3000
 
 Top 10 by Momentum Score:
- 1. FIGR_HELOC  score=   5.70  1h=  0.00%  24h=  5.69%
- 2. BTW     score=   4.74  1h= -0.59%  24h=  6.30%
- 3. U       score=   4.62  1h=  0.00%  24h= -0.06%
- 4. XMR     score=   4.19  1h= -0.55%  24h=  5.52%
- 5. RLUSD   score=   3.49  1h=  0.01%  24h=  0.00%
- 6. LEO     score=   2.71  1h=  0.64%  24h=  0.46%
- 7. BCH     score=   1.83  1h= -0.08%  24h=  1.26%
- 8. NEAR    score=   1.41  1h=  0.36%  24h= -1.79%
- 9. USDS    score=   1.15  1h= -0.00%  24h= -0.01%
-10. PAXG    score=   0.93  1h=  0.06%  24h= -0.05%
+ 1. BTW     score=  10.89  1h=  5.25%  24h= -7.90%
+ 2. FIGR_HELOC  score=   5.71  1h= -0.00%  24h=  5.70%
+ 3. U       score=   3.42  1h= -0.01%  24h=  0.01%
+ 4. RLUSD   score=   2.63  1h= -0.00%  24h=  0.01%
+ 5. LINK    score=   1.90  1h=  0.21%  24h=  0.25%
+ 6. LEO     score=   1.25  1h=  0.00%  24h=  1.23%
+ 7. USDS    score=   0.82  1h=  0.01%  24h= -0.01%
+ 8. PAXG    score=   0.52  1h=  0.00%  24h= -0.10%
+ 9. XAUT    score=   0.43  1h= -0.02%  24h= -0.17%
+10. EURSAFO  score=   0.17  1h=  0.03%  24h=  0.05%
