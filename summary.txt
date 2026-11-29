@@ -1,19 +1,19 @@
-Updated: 2026-11-29T08:38:24.815386+00:00
+Updated: 2026-11-29T17:41:23.000347+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Bitway (BTW)
-  Score: 10.891
-  1h: 5.25% | 24h: -7.90%
-  Price: $1.3000
+  Rain (RAIN)
+  Score: 247.173
+  1h: 56.09% | 24h: 50.70%
+  Price: $0.0032
 
 Top 10 by Momentum Score:
- 1. BTW     score=  10.89  1h=  5.25%  24h= -7.90%
- 2. FIGR_HELOC  score=   5.71  1h= -0.00%  24h=  5.70%
- 3. U       score=   3.42  1h= -0.01%  24h=  0.01%
- 4. RLUSD   score=   2.63  1h= -0.00%  24h=  0.01%
- 5. LINK    score=   1.90  1h=  0.21%  24h=  0.25%
- 6. LEO     score=   1.25  1h=  0.00%  24h=  1.23%
- 7. USDS    score=   0.82  1h=  0.01%  24h= -0.01%
- 8. PAXG    score=   0.52  1h=  0.00%  24h= -0.10%
- 9. XAUT    score=   0.43  1h= -0.02%  24h= -0.17%
-10. EURSAFO  score=   0.17  1h=  0.03%  24h=  0.05%
+ 1. RAIN    score= 247.17  1h= 56.09%  24h= 50.70%
+ 2. HYPE    score=   9.88  1h=  0.72%  24h=  5.63%
+ 3. BTW     score=   9.79  1h=  1.32%  24h=  4.81%
+ 4. TAO     score=   5.83  1h=  0.72%  24h=  1.89%
+ 5. NEAR    score=   5.09  1h=  0.41%  24h=  1.27%
+ 6. BCH     score=   4.93  1h=  0.44%  24h=  2.38%
+ 7. ZEC     score=   4.31  1h= -0.18%  24h=  3.49%
+ 8. U       score=   4.26  1h=  0.02%  24h=  0.00%
+ 9. DOGE    score=   4.05  1h=  0.16%  24h=  2.20%
+10. SOL     score=   3.92  1h=  0.07%  24h=  1.99%
