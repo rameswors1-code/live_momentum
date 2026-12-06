@@ -1,19 +1,19 @@
-Updated: 2026-12-05T23:10:46.334964+00:00
+Updated: 2026-12-06T07:16:12.355158+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Hedera (HBAR)
-  Score: 49.927
-  1h: 5.18% | 24h: 27.83%
-  Price: $0.0514
+  Pepe (PEPE)
+  Score: 42.115
+  1h: 2.46% | 24h: 12.58%
+  Price: $0.0000
 
 Top 10 by Momentum Score:
- 1. HBAR    score=  49.93  1h=  5.18%  24h= 27.83%
- 2. XLM     score=  32.38  1h=  3.37%  24h= 17.73%
- 3. SUI     score=  16.55  1h= -1.20%  24h=  8.30%
- 4. UNI     score=  13.00  1h= -1.76%  24h=  7.40%
- 5. U       score=  12.44  1h= -0.01%  24h= -0.01%
- 6. RLUSD   score=  12.17  1h=  0.01%  24h= -0.03%
- 7. GRAM    score=  11.73  1h= -2.35%  24h= 17.58%
- 8. SOL     score=   9.61  1h= -1.41%  24h=  4.46%
- 9. TAO     score=   9.13  1h= -0.89%  24h=  5.99%
-10. NEAR    score=   8.65  1h= -1.79%  24h=  0.95%
+ 1. PEPE    score=  42.12  1h=  2.46%  24h= 12.58%
+ 2. XLM     score=  14.58  1h=  1.40%  24h=  7.19%
+ 3. HBAR    score=  13.70  1h=  0.59%  24h=  7.52%
+ 4. NEAR    score=  11.47  1h=  0.32%  24h=  0.12%
+ 5. GRAM    score=  11.16  1h=  0.49%  24h=  7.80%
+ 6. UNI     score=  10.53  1h=  0.50%  24h= -0.11%
+ 7. SUI     score=  10.31  1h=  0.41%  24h= -0.28%
+ 8. U       score=  10.27  1h= -0.00%  24h=  0.14%
+ 9. SOL     score=   8.26  1h= -0.29%  24h=  1.23%
+10. ETH     score=   7.80  1h=  0.32%  24h= -1.13%
