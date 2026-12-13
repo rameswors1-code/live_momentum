@@ -1,19 +1,19 @@
-Updated: 2026-12-13T02:44:39.878002+00:00
+Updated: 2026-12-13T17:25:29.739084+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Uniswap (UNI)
-  Score: 9.62
-  1h: 0.77% | 24h: 4.67%
-  Price: $3.9500
+  Bitway (BTW)
+  Score: 8.088
+  1h: 1.94% | 24h: 0.99%
+  Price: $4.4100
 
 Top 10 by Momentum Score:
- 1. UNI     score=   9.62  1h=  0.77%  24h=  4.67%
- 2. XMR     score=   6.93  1h=  0.81%  24h=  3.88%
- 3. LTC     score=   6.86  1h= -0.37%  24h=  4.95%
- 4. PEPE    score=   6.26  1h=  0.52%  24h= -0.30%
- 5. BTW     score=   6.20  1h=  2.93%  24h= -4.66%
- 6. OKB     score=   4.64  1h=  0.10%  24h=  3.78%
- 7. LEO     score=   3.96  1h=  0.28%  24h=  2.97%
- 8. DOGE    score=   3.33  1h=  0.25%  24h=  1.15%
- 9. RLUSD   score=   3.24  1h= -0.02%  24h=  0.00%
-10. AVAX    score=   3.24  1h=  0.11%  24h=  0.86%
+ 1. BTW     score=   8.09  1h=  1.94%  24h=  0.99%
+ 2. QNT     score=   7.03  1h=  0.21%  24h=  4.61%
+ 3. PEPE    score=   5.57  1h=  0.00%  24h=  0.34%
+ 4. UNI     score=   5.49  1h= -0.63%  24h=  3.79%
+ 5. RLUSD   score=   3.94  1h= -0.01%  24h= -0.01%
+ 6. LEO     score=   3.50  1h= -0.07%  24h=  3.74%
+ 7. LTC     score=   3.30  1h=  0.06%  24h=  0.37%
+ 8. U       score=   2.19  1h= -0.01%  24h=  0.02%
+ 9. HYPE    score=   2.17  1h= -0.62%  24h=  2.78%
+10. BCH     score=   2.00  1h=  0.31%  24h=  0.32%
