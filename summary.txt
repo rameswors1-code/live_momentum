@@ -1,19 +1,19 @@
-Updated: 2026-12-13T17:25:29.739084+00:00
+Updated: 2026-12-14T07:41:41.775568+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Bitway (BTW)
-  Score: 8.088
-  1h: 1.94% | 24h: 0.99%
-  Price: $4.4100
+  Cronos (CRO)
+  Score: 20.174
+  1h: 4.38% | 24h: 4.67%
+  Price: $0.0353
 
 Top 10 by Momentum Score:
- 1. BTW     score=   8.09  1h=  1.94%  24h=  0.99%
- 2. QNT     score=   7.03  1h=  0.21%  24h=  4.61%
- 3. PEPE    score=   5.57  1h=  0.00%  24h=  0.34%
- 4. UNI     score=   5.49  1h= -0.63%  24h=  3.79%
- 5. RLUSD   score=   3.94  1h= -0.01%  24h= -0.01%
- 6. LEO     score=   3.50  1h= -0.07%  24h=  3.74%
- 7. LTC     score=   3.30  1h=  0.06%  24h=  0.37%
- 8. U       score=   2.19  1h= -0.01%  24h=  0.02%
- 9. HYPE    score=   2.17  1h= -0.62%  24h=  2.78%
-10. BCH     score=   2.00  1h=  0.31%  24h=  0.32%
+ 1. CRO     score=  20.17  1h=  4.38%  24h=  4.67%
+ 2. UNI     score=   5.59  1h=  0.86%  24h= -0.19%
+ 3. BTW     score=   5.04  1h=  2.37%  24h= -3.50%
+ 4. RLUSD   score=   4.99  1h=  0.03%  24h= -0.00%
+ 5. HYPE    score=   2.96  1h=  0.64%  24h= -0.75%
+ 6. LINK    score=   2.69  1h=  0.43%  24h=  0.49%
+ 7. ETH     score=   2.63  1h=  0.44%  24h= -0.57%
+ 8. U       score=   2.34  1h=  0.01%  24h= -0.01%
+ 9. PEPE    score=   2.33  1h= -0.52%  24h= -0.88%
+10. SHIB    score=   2.04  1h=  0.22%  24h=  0.64%
