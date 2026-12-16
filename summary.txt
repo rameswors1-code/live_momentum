@@ -1,19 +1,19 @@
-Updated: 2026-12-15T04:56:23.291562+00:00
+Updated: 2026-12-16T01:01:25.957242+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Monero (XMR)
-  Score: 9.608
-  1h: 2.09% | 24h: 1.93%
-  Price: $355.9800
+  NEAR Protocol (NEAR)
+  Score: 8.439
+  1h: -0.51% | 24h: 3.18%
+  Price: $2.3300
 
 Top 10 by Momentum Score:
- 1. XMR     score=   9.61  1h=  2.09%  24h=  1.93%
- 2. RLUSD   score=   6.03  1h=  0.02%  24h= -0.00%
- 3. U       score=   4.74  1h=  0.01%  24h=  0.00%
- 4. PAXG    score=   3.37  1h=  0.12%  24h= -0.09%
- 5. XAUT    score=   2.65  1h=  0.14%  24h= -0.11%
- 6. LTC     score=   1.61  1h=  0.10%  24h= -1.98%
- 7. USDS    score=   1.51  1h=  0.00%  24h= -0.00%
- 8. BTW     score=   1.38  1h=  1.22%  24h= -3.08%
- 9. TAO     score=   0.99  1h=  0.32%  24h= -3.36%
-10. CC      score=   0.70  1h=  0.98%  24h= -2.85%
+ 1. NEAR    score=   8.44  1h= -0.51%  24h=  3.18%
+ 2. PEPE    score=   7.37  1h=  0.13%  24h= -0.70%
+ 3. RLUSD   score=   6.33  1h= -0.00%  24h= -0.00%
+ 4. U       score=   5.82  1h=  0.01%  24h= -0.01%
+ 5. UNI     score=   4.94  1h=  0.04%  24h=  0.78%
+ 6. ADA     score=   4.26  1h=  0.11%  24h=  1.89%
+ 7. FIGR_HELOC  score=   4.12  1h=  0.01%  24h=  4.03%
+ 8. LTC     score=   4.00  1h= -0.50%  24h=  2.07%
+ 9. QNT     score=   3.94  1h= -0.07%  24h=  2.96%
+10. CC      score=   3.73  1h= -0.07%  24h=  3.81%
