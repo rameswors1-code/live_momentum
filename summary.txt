@@ -1,19 +1,19 @@
-Updated: 2026-12-17T02:14:32.273101+00:00
+Updated: 2026-12-17T09:37:31.543305+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   Pepe (PEPE)
-  Score: 25.129
-  1h: 2.54% | 24h: 7.94%
+  Score: 14.528
+  1h: -0.05% | 24h: 5.32%
   Price: $0.0000
 
 Top 10 by Momentum Score:
- 1. PEPE    score=  25.13  1h=  2.54%  24h=  7.94%
- 2. TAO     score=  16.89  1h=  2.51%  24h=  5.95%
- 3. HYPE    score=  16.09  1h=  1.79%  24h=  7.16%
- 4. BTW     score=  15.94  1h= -0.00%  24h= 15.70%
- 5. UNI     score=  12.14  1h=  1.84%  24h=  3.08%
- 6. AVAX    score=  10.00  1h=  1.00%  24h=  4.40%
- 7. ZEC     score=   9.93  1h=  0.76%  24h=  5.28%
- 8. CRO     score=   9.18  1h=  1.82%  24h=  2.69%
- 9. SUI     score=   8.81  1h=  1.54%  24h= -0.11%
-10. ETH     score=   8.07  1h=  1.50%  24h=  0.37%
+ 1. PEPE    score=  14.53  1h= -0.05%  24h=  5.32%
+ 2. GRAM    score=  14.36  1h=  1.09%  24h=  9.81%
+ 3. LINK    score=   9.27  1h=  0.21%  24h=  7.10%
+ 4. SUI     score=   9.17  1h=  0.29%  24h=  4.70%
+ 5. NEAR    score=   8.69  1h=  0.40%  24h=  2.22%
+ 6. TAO     score=   8.57  1h=  0.27%  24h=  5.28%
+ 7. ZEC     score=   8.38  1h= -0.60%  24h=  8.58%
+ 8. ADA     score=   8.15  1h=  0.28%  24h=  5.09%
+ 9. RLUSD   score=   7.90  1h=  0.00%  24h=  0.01%
+10. UNI     score=   7.78  1h= -0.04%  24h=  5.31%
