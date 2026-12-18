@@ -1,19 +1,19 @@
-Updated: 2026-12-18T08:01:31.733712+00:00
+Updated: 2026-12-18T14:56:00.404548+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Ethena (ENA)
-  Score: 15.509
-  1h: -0.53% | 24h: 7.70%
-  Price: $0.1156
+  Ripple USD (RLUSD)
+  Score: 6.327
+  1h: -0.01% | 24h: -0.01%
+  Price: $0.9997
 
 Top 10 by Momentum Score:
- 1. ENA     score=  15.51  1h= -0.53%  24h=  7.70%
- 2. XMR     score=  10.98  1h=  1.86%  24h=  4.19%
- 3. PEPE    score=   9.94  1h=  0.41%  24h=  0.17%
- 4. SUI     score=   7.19  1h=  0.13%  24h=  2.94%
- 5. RLUSD   score=   6.44  1h=  0.00%  24h= -0.02%
- 6. UNI     score=   5.88  1h=  0.54%  24h=  1.08%
- 7. U       score=   5.33  1h=  0.01%  24h= -0.03%
- 8. ETH     score=   5.20  1h=  0.13%  24h=  1.72%
- 9. LINK    score=   4.09  1h=  0.03%  24h=  2.72%
-10. HBAR    score=   3.93  1h= -0.17%  24h=  3.37%
+ 1. RLUSD   score=   6.33  1h= -0.01%  24h= -0.01%
+ 2. U       score=   5.43  1h= -0.02%  24h= -0.03%
+ 3. PEPE    score=   4.04  1h= -0.32%  24h= -1.70%
+ 4. ENA     score=   3.28  1h= -0.76%  24h= -1.95%
+ 5. LTC     score=   2.35  1h= -0.12%  24h=  0.07%
+ 6. SUI     score=   2.19  1h= -0.60%  24h=  0.87%
+ 7. UNI     score=   1.29  1h= -0.68%  24h=  0.88%
+ 8. USDS    score=   1.09  1h= -0.05%  24h= -0.01%
+ 9. LINK    score=   0.85  1h= -0.43%  24h=  1.14%
+10. ETH     score=   0.71  1h= -0.45%  24h= -0.38%
