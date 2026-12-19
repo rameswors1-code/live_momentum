@@ -1,19 +1,19 @@
-Updated: 2026-12-19T15:49:14.506468+00:00
+Updated: 2026-12-19T19:44:35.636456+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   Ethena (ENA)
-  Score: 19.279
-  1h: 0.01% | 24h: 13.29%
-  Price: $0.1282
+  Score: 23.282
+  1h: 1.85% | 24h: 10.25%
+  Price: $0.1289
 
 Top 10 by Momentum Score:
- 1. ENA     score=  19.28  1h=  0.01%  24h= 13.29%
- 2. PEPE    score=  17.16  1h= -0.22%  24h=  9.40%
- 3. SOL     score=  12.65  1h=  0.36%  24h=  7.74%
- 4. TAO     score=  11.47  1h= -0.98%  24h= 12.51%
- 5. XMR     score=  11.40  1h=  1.67%  24h=  5.28%
- 6. UNI     score=  10.16  1h= -1.01%  24h=  9.08%
- 7. BCH     score=   9.34  1h=  0.66%  24h=  5.91%
- 8. DOGE    score=   8.97  1h= -0.39%  24h=  8.25%
- 9. XRP     score=   8.20  1h=  0.60%  24h=  4.88%
-10. ETH     score=   7.58  1h= -0.11%  24h=  5.71%
+ 1. ENA     score=  23.28  1h=  1.85%  24h= 10.25%
+ 2. PEPE    score=  20.69  1h=  0.87%  24h=  9.20%
+ 3. UNI     score=  12.40  1h=  0.19%  24h=  7.13%
+ 4. TAO     score=  11.71  1h= -0.02%  24h=  9.39%
+ 5. LTC     score=   9.34  1h=  0.44%  24h=  5.20%
+ 6. SUI     score=   8.88  1h=  0.56%  24h=  2.87%
+ 7. NEAR    score=   8.06  1h=  0.70%  24h=  2.26%
+ 8. SOL     score=   7.65  1h=  0.28%  24h=  3.43%
+ 9. DOGE    score=   7.61  1h=  0.25%  24h=  4.69%
+10. ZEC     score=   6.34  1h=  0.94%  24h=  1.86%
