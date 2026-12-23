@@ -1,19 +1,19 @@
-Updated: 2026-12-23T00:21:33.658979+00:00
+Updated: 2026-12-23T07:05:51.080068+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   Zcash (ZEC)
-  Score: 17.034
-  1h: -3.31% | 24h: 24.29%
-  Price: $760.1900
+  Score: 24.755
+  1h: 0.24% | 24h: 18.91%
+  Price: $714.7200
 
 Top 10 by Momentum Score:
- 1. ZEC     score=  17.03  1h= -3.31%  24h= 24.29%
- 2. QNT     score=   7.66  1h=  0.02%  24h=  6.66%
- 3. U       score=   6.89  1h= -0.02%  24h= -0.09%
- 4. RLUSD   score=   5.90  1h= -0.01%  24h= -0.02%
- 5. CC      score=   5.90  1h=  0.03%  24h=  5.59%
- 6. DOGE    score=   5.53  1h= -0.98%  24h=  6.60%
- 7. OKB     score=   4.02  1h= -0.10%  24h=  3.94%
- 8. FIGR_HELOC  score=   3.43  1h=  0.00%  24h=  3.21%
- 9. TRX     score=   2.71  1h= -0.00%  24h=  2.22%
-10. BTC     score=   2.12  1h= -1.56%  24h=  6.15%
+ 1. ZEC     score=  24.75  1h=  0.24%  24h= 18.91%
+ 2. NEAR    score=   9.08  1h=  0.06%  24h=  2.73%
+ 3. SOL     score=   8.62  1h=  0.31%  24h=  3.66%
+ 4. HYPE    score=   8.50  1h=  0.47%  24h=  4.57%
+ 5. BTC     score=   8.37  1h=  0.37%  24h=  5.63%
+ 6. U       score=   8.22  1h= -0.02%  24h= -0.08%
+ 7. ETH     score=   8.07  1h=  0.10%  24h=  5.14%
+ 8. SUI     score=   7.19  1h=  0.21%  24h=  2.34%
+ 9. DOGE    score=   7.17  1h= -0.17%  24h=  5.25%
+10. ENA     score=   6.74  1h= -0.62%  24h=  1.40%
