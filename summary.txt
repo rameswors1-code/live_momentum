@@ -1,19 +1,19 @@
-Updated: 2026-12-23T21:14:26.830938+00:00
+Updated: 2026-12-24T02:25:13.091448+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   Venice Token (VVV)
-  Score: 14.317
-  1h: 2.76% | 24h: 3.34%
-  Price: $31.5200
+  Score: 17.009
+  1h: 0.70% | 24h: 13.39%
+  Price: $32.6200
 
 Top 10 by Momentum Score:
- 1. VVV     score=  14.32  1h=  2.76%  24h=  3.34%
- 2. ENA     score=  10.37  1h= -0.71%  24h=  3.69%
- 3. NEAR    score=   7.33  1h=  0.76%  24h= -0.51%
- 4. U       score=   7.15  1h= -0.01%  24h=  0.02%
- 5. RLUSD   score=   5.12  1h=  0.01%  24h= -0.01%
- 6. FIGR_HELOC  score=   4.17  1h= -0.00%  24h=  3.87%
- 7. TAO     score=   3.86  1h=  0.78%  24h= -1.32%
- 8. ZEC     score=   3.77  1h=  1.20%  24h= -5.03%
- 9. SUI     score=   3.48  1h= -0.09%  24h= -0.44%
-10. AVAX    score=   3.43  1h=  0.41%  24h= -0.41%
+ 1. VVV     score=  17.01  1h=  0.70%  24h= 13.39%
+ 2. ENA     score=  13.62  1h= -0.25%  24h=  7.57%
+ 3. TAO     score=   9.05  1h=  0.18%  24h=  6.42%
+ 4. UNI     score=   8.32  1h=  0.34%  24h=  4.57%
+ 5. NEAR    score=   7.38  1h=  0.33%  24h=  2.55%
+ 6. SUI     score=   6.86  1h=  0.33%  24h=  2.38%
+ 7. PEPE    score=   6.61  1h=  0.39%  24h=  0.29%
+ 8. AVAX    score=   6.46  1h=  0.41%  24h=  3.04%
+ 9. LTC     score=   6.25  1h=  0.78%  24h=  1.75%
+10. SOL     score=   5.74  1h=  0.30%  24h=  1.40%
