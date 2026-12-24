@@ -1,19 +1,19 @@
-Updated: 2026-12-24T17:39:11.610697+00:00
+Updated: 2026-12-24T22:45:09.047996+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   United Stables (U)
-  Score: 62.421
-  1h: 0.01% | 24h: 0.06%
+  Score: 61.879
+  1h: -0.01% | 24h: 0.06%
   Price: $1.0000
 
 Top 10 by Momentum Score:
- 1. U       score=  62.42  1h=  0.01%  24h=  0.06%
- 2. ZEC     score=  15.46  1h=  0.23%  24h= 12.04%
- 3. VVV     score=  14.41  1h=  0.38%  24h= 11.34%
- 4. ENA     score=  11.88  1h= -0.43%  24h=  5.45%
- 5. XMR     score=  10.34  1h=  0.77%  24h=  7.35%
- 6. BTC     score=   9.96  1h=  0.74%  24h=  6.11%
- 7. NEAR    score=   8.73  1h=  0.16%  24h=  4.34%
- 8. WBT     score=   8.47  1h=  0.60%  24h=  5.59%
- 9. PEPE    score=   8.44  1h=  0.44%  24h=  2.14%
-10. SOL     score=   7.58  1h= -0.00%  24h=  4.39%
+ 1. U       score=  61.88  1h= -0.01%  24h=  0.06%
+ 2. ZEC     score=  15.11  1h=  0.94%  24h=  8.97%
+ 3. ENA     score=  13.18  1h=  0.73%  24h=  2.95%
+ 4. XMR     score=   8.53  1h=  1.33%  24h=  3.57%
+ 5. HYPE    score=   7.35  1h=  0.87%  24h=  2.73%
+ 6. SOL     score=   7.17  1h=  0.17%  24h=  3.28%
+ 7. HBAR    score=   6.29  1h=  0.16%  24h=  4.76%
+ 8. XRP     score=   6.13  1h= -0.16%  24h=  4.59%
+ 9. LINK    score=   6.05  1h=  0.59%  24h=  2.80%
+10. RLUSD   score=   6.04  1h=  0.01%  24h=  0.02%
