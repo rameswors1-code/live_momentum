@@ -1,19 +1,19 @@
-Updated: 2026-12-26T20:46:32.615140+00:00
+Updated: 2026-12-27T00:34:56.801037+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   Bittensor (TAO)
-  Score: 27.389
-  1h: 4.07% | 24h: 10.36%
-  Price: $186.7400
+  Score: 7.194
+  1h: -0.51% | 24h: 5.99%
+  Price: $185.3900
 
 Top 10 by Momentum Score:
- 1. TAO     score=  27.39  1h=  4.07%  24h= 10.36%
- 2. OKB     score=   6.66  1h=  0.93%  24h=  3.04%
- 3. CC      score=   5.85  1h=  0.28%  24h=  4.71%
- 4. FIGR_HELOC  score=   5.48  1h=  1.22%  24h=  1.22%
- 5. LTC     score=   4.52  1h=  0.37%  24h=  1.68%
- 6. UNI     score=   4.29  1h=  0.10%  24h=  1.96%
- 7. NEAR    score=   3.75  1h=  0.31%  24h=  0.54%
- 8. VVV     score=   3.72  1h= -0.08%  24h=  3.44%
- 9. RLUSD   score=   3.71  1h=  0.01%  24h=  0.00%
-10. U       score=   3.34  1h=  0.00%  24h=  0.00%
+ 1. TAO     score=   7.19  1h= -0.51%  24h=  5.99%
+ 2. FIGR_HELOC  score=   5.48  1h=  1.22%  24h=  1.22%
+ 3. UNI     score=   3.85  1h=  0.25%  24h=  0.92%
+ 4. VVV     score=   3.46  1h=  0.16%  24h=  2.39%
+ 5. ENA     score=   3.33  1h=  0.70%  24h= -1.63%
+ 6. CC      score=   3.05  1h=  0.24%  24h=  2.06%
+ 7. RLUSD   score=   2.97  1h=  0.00%  24h= -0.01%
+ 8. U       score=   2.41  1h= -0.00%  24h=  0.01%
+ 9. LTC     score=   2.12  1h=  0.34%  24h= -0.54%
+10. OKB     score=   2.05  1h=  0.17%  24h=  1.05%
