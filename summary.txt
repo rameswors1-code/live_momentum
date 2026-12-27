@@ -1,19 +1,19 @@
-Updated: 2026-12-27T14:26:38.584629+00:00
+Updated: 2026-12-27T19:37:41.682904+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Bittensor (TAO)
-  Score: 7.095
-  1h: 0.01% | 24h: 4.17%
-  Price: $186.1300
+  Uniswap (UNI)
+  Score: 7.76
+  1h: 0.32% | 24h: 3.49%
+  Price: $4.6400
 
 Top 10 by Momentum Score:
- 1. TAO     score=   7.09  1h=  0.01%  24h=  4.17%
- 2. RLUSD   score=   2.95  1h= -0.00%  24h=  0.01%
- 3. LTC     score=   2.28  1h= -0.23%  24h=  1.57%
- 4. U       score=   2.19  1h=  0.01%  24h=  0.02%
- 5. ENA     score=   2.08  1h= -0.47%  24h=  0.85%
- 6. CC      score=   1.77  1h=  0.44%  24h=  0.15%
- 7. AVAX    score=   1.57  1h= -0.26%  24h=  1.19%
- 8. CRO     score=   1.28  1h=  0.16%  24h=  0.64%
- 9. GRAM    score=   1.16  1h=  0.18%  24h=  0.13%
-10. LEO     score=   0.79  1h= -0.06%  24h=  0.99%
+ 1. UNI     score=   7.76  1h=  0.32%  24h=  3.49%
+ 2. XMR     score=   6.44  1h=  0.83%  24h=  3.30%
+ 3. TAO     score=   6.27  1h=  0.89%  24h=  0.60%
+ 4. CC      score=   4.64  1h=  0.77%  24h=  1.87%
+ 5. NEAR    score=   4.50  1h=  0.33%  24h=  0.77%
+ 6. SOL     score=   3.97  1h=  0.35%  24h=  1.53%
+ 7. ZEC     score=   3.74  1h= -0.02%  24h=  2.74%
+ 8. LINK    score=   3.67  1h=  0.49%  24h=  1.34%
+ 9. PEPE    score=   3.38  1h=  0.25%  24h= -0.87%
+10. RLUSD   score=   3.21  1h=  0.00%  24h=  0.02%
