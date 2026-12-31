@@ -1,19 +1,19 @@
-Updated: 2026-12-30T20:43:05.834508+00:00
+Updated: 2026-12-31T01:37:58.703515+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  NEAR Protocol (NEAR)
-  Score: 36.003
-  1h: 4.30% | 24h: 12.67%
-  Price: $2.5300
+  Zcash (ZEC)
+  Score: 27.109
+  1h: 2.87% | 24h: 13.93%
+  Price: $995.6700
 
 Top 10 by Momentum Score:
- 1. NEAR    score=  36.00  1h=  4.30%  24h= 12.67%
- 2. ZEC     score=  18.39  1h=  1.00%  24h= 12.03%
- 3. ENA     score=  11.84  1h=  0.08%  24h=  4.72%
- 4. UNI     score=  11.18  1h=  0.41%  24h=  6.13%
- 5. PEPE    score=   9.45  1h=  0.71%  24h=  2.77%
- 6. CC      score=   7.16  1h= -0.69%  24h=  9.29%
- 7. OKB     score=   4.79  1h=  0.77%  24h=  1.80%
- 8. RLUSD   score=   4.15  1h=  0.00%  24h=  0.02%
- 9. HYPE    score=   3.82  1h=  0.23%  24h=  0.81%
-10. ETH     score=   3.75  1h=  0.09%  24h=  1.78%
+ 1. ZEC     score=  27.11  1h=  2.87%  24h= 13.93%
+ 2. ENA     score=  26.92  1h=  1.77%  24h= 12.45%
+ 3. NEAR    score=  25.05  1h=  1.07%  24h= 12.31%
+ 4. UNI     score=  21.64  1h=  1.99%  24h= 10.13%
+ 5. PEPE    score=  19.33  1h=  1.87%  24h=  7.44%
+ 6. BCH     score=  17.42  1h=  2.86%  24h=  6.37%
+ 7. ETH     score=  17.30  1h=  2.55%  24h=  6.31%
+ 8. ADA     score=  17.01  1h=  2.50%  24h=  5.58%
+ 9. SUI     score=  16.98  1h=  2.68%  24h=  3.27%
+10. LINK    score=  16.83  1h=  2.83%  24h=  5.69%
