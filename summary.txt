@@ -1,19 +1,19 @@
-Updated: 2027-01-01T06:34:44.822412+00:00
+Updated: 2027-01-01T15:44:17.131019+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
   NEAR Protocol (NEAR)
-  Score: 6.754
-  1h: 0.80% | 24h: -1.50%
-  Price: $2.5700
+  Score: 7.484
+  1h: -1.16% | 24h: 5.67%
+  Price: $2.6800
 
 Top 10 by Momentum Score:
- 1. NEAR    score=   6.75  1h=  0.80%  24h= -1.50%
- 2. U       score=   4.10  1h= -0.01%  24h= -0.02%
- 3. RLUSD   score=   3.71  1h=  0.01%  24h=  0.01%
- 4. OKB     score=   2.65  1h=  0.84%  24h= -0.78%
- 5. HYPE    score=   2.64  1h=  0.02%  24h=  0.57%
- 6. XMR     score=   2.14  1h=  0.43%  24h=  0.41%
- 7. XAUT    score=   1.63  1h=  0.01%  24h=  0.29%
- 8. SUI     score=   1.49  1h=  0.25%  24h= -3.28%
- 9. FIGR_HELOC  score=   1.36  1h= -0.00%  24h=  1.25%
-10. LEO     score=   1.29  1h=  0.34%  24h=  0.10%
+ 1. NEAR    score=   7.48  1h= -1.16%  24h=  5.67%
+ 2. VVV     score=   5.65  1h= -0.58%  24h=  6.52%
+ 3. U       score=   3.51  1h= -0.00%  24h=  0.01%
+ 4. RLUSD   score=   3.14  1h= -0.01%  24h= -0.01%
+ 5. GRAM    score=   2.97  1h= -0.29%  24h=  3.43%
+ 6. ADA     score=   2.69  1h= -0.72%  24h=  2.41%
+ 7. CC      score=   2.55  1h= -0.83%  24h=  5.26%
+ 8. SUI     score=   1.74  1h= -1.15%  24h=  2.50%
+ 9. XMR     score=   1.51  1h= -0.15%  24h=  1.85%
+10. TRX     score=   1.47  1h=  0.34%  24h= -0.07%
