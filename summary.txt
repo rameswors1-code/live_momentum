@@ -1,19 +1,19 @@
-Updated: 2027-01-02T03:18:55.371343+00:00
+Updated: 2027-01-02T11:18:16.435407+00:00
 
 HIGHEST MOMENTUM COIN (Top 50):
-  Cronos (CRO)
-  Score: 9.496
-  1h: 1.98% | 24h: 2.45%
-  Price: $0.0318
+  Quant (QNT)
+  Score: 6.355
+  1h: 1.22% | 24h: 0.28%
+  Price: $116.2500
 
 Top 10 by Momentum Score:
- 1. CRO     score=   9.50  1h=  1.98%  24h=  2.45%
- 2. VVV     score=   6.67  1h=  0.40%  24h=  3.43%
- 3. NEAR    score=   3.69  1h= -1.14%  24h=  1.63%
- 4. RLUSD   score=   3.31  1h= -0.01%  24h= -0.00%
- 5. U       score=   3.08  1h= -0.00%  24h=  0.03%
- 6. FIGR_HELOC  score=   2.76  1h=  0.00%  24h=  2.75%
- 7. ENA     score=   1.65  1h= -0.73%  24h= -3.27%
- 8. USDY    score=   1.23  1h=  0.33%  24h=  0.06%
- 9. USDS    score=   0.61  1h= -0.00%  24h=  0.01%
-10. ADA     score=   0.54  1h=  0.10%  24h= -2.52%
+ 1. QNT     score=   6.36  1h=  1.22%  24h=  0.28%
+ 2. RLUSD   score=   3.84  1h=  0.01%  24h= -0.01%
+ 3. VVV     score=   3.71  1h=  0.43%  24h=  0.23%
+ 4. U       score=   3.24  1h=  0.00%  24h=  0.02%
+ 5. ENA     score=   2.10  1h=  1.30%  24h=-11.89%
+ 6. XMR     score=   1.75  1h=  1.25%  24h= -2.86%
+ 7. PAXG    score=   0.79  1h=  0.09%  24h= -0.53%
+ 8. USDS    score=   0.60  1h= -0.01%  24h=  0.00%
+ 9. XAUT    score=   0.51  1h=  0.06%  24h= -0.48%
+10. GRAM    score=   0.22  1h=  0.86%  24h= -3.37%
